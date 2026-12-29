@@ -69,6 +69,7 @@ export const BOOKS: readonly BookDefinition[] = [
   { id: 'redemption-hymns', name: 'Redemption Hymns', abbreviation: 'R.H.' },
   { id: 'redemption-songs', name: 'Redemption Songs', abbreviation: 'R.S.' },
   { id: 'reichs-liederbuch', name: 'Reichs-Liederbuch', abbreviation: 'R.' },
+  { id: 'ruhaya-hymn-book', name: 'Ruhaya Hymn Book', abbreviation: 'RHB.' },
   {
     id: 'sacred-song-solos',
     name: 'Sacred Songs and Solos',
@@ -117,6 +118,7 @@ export const BOOK_CODE_LOOKUP: Record<string, string> = {
   'DF.': 'Cantiques des écoles du dimanche de France ',
   'OC.': 'Oxford Book of Carols ',
   'SP.': 'Songs of Praise ',
+  'RHB.': 'Ruhaya Hymn Book',
 
   // Single-letter abbreviations (must come last — substrings of the above)
   'A.': "Indirimbo z'Itorero Adventiste ",
