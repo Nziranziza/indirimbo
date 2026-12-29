@@ -11,6 +11,7 @@ export interface Song {
   readonly category?: string;
   readonly subcategory?: string;
   readonly origin?: string;
+  readonly author?: string;
   readonly bibleRef?: string;
   readonly sharedMelody?: readonly (number | string)[];
   readonly references?: readonly SongReference[];
