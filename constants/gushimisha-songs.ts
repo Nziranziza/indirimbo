@@ -13445,7 +13445,7 @@ export const songs: Song[] = [
   },
   {
     "number": 397,
-    "name": "Mw isi tubonana n’ inshuti",
+    "name": "Mw’ isi tubonana n’ inshuti",
     "url": "https://indirimbo.rw/song/gushimisha/397",
     "key": "mi",
     "references": [{"codes":"U.275"}, {"codes":"H.509"}, {"codes":"V.251"}],
@@ -13453,7 +13453,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Mw isi tubonana n’ inshuti,\nTugatandukana vuba:\nMw ijuru si ko biri"
+        "content": "Mw’ isi tubonana n’ inshuti,\nTugatandukana vuba:\nMw’ ijuru si ko biri."
       },
       {
         "type": "chorus",
@@ -13462,23 +13462,23 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 2,
-        "content": "Ni hw abakund’ Umwami Yesu\nBose bazateranira,\nBatagitandukana"
+        "content": "Ni hw’ abakund’ Umwami Yesu\nBose bazateranira,\nBatagitandukana."
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "Kandi tubony’ Umucunguzi,\nTuzagir’ umunezero\nUrut’ iyindi yose"
+        "content": "Kandi tubony’ Umucunguzi,\nTuzagir’ umunezero\nUrut’ iyindi yose."
       },
       {
         "type": "verse",
         "number": 4,
-        "content": "Kandi tuzajya duhimbaza\nYesu, tumuririmbira\nMw ijur’ iteka ryose"
+        "content": "Kandi tuzajya duhimbaza\nYesu, tumuririmbira\nMw’ ijur’ iteka ryose."
       }
     ]
   },
   {
     "number": 398,
-    "name": "Kwa Data mw ijuru, nta wubabara",
+    "name": "Kwa Data mw’ ijuru, nta wubabara",
     "url": "https://indirimbo.rw/song/gushimisha/398",
     "key": "mi",
     "references": [{"codes":"CSSM.188"}],
@@ -13486,12 +13486,12 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Kwa Data mw ijuru, nta wubabara,\nNta wubabara, nta wubabara\nKwa Data mw ijuru, nta wubabara:\nBaranezerwa!"
+        "content": "Kwa Data mw’ ijuru, nta wubabara,\nNta wubabara, nta wubabara\nKwa Data mw’ ijuru, nta wubabara:\nBaranezerwa!"
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Kwa Data mw ijuru, nta wiganyira,\nNta wiganyira, nta wiganyira\nKwa Data mw ijuru, nta wiganyira:\nHo n’ amahoro!"
+        "content": "Kwa Data mw’ ijuru, nta wiganyira,\nNta wiganyira, nta wiganyira\nKwa Data mw’ ijuru, nta wiganyira:\nHo n’ amahoro!"
       },
       {
         "type": "verse",
@@ -13521,17 +13521,17 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 8,
-        "content": ". . . . nta n’ abagipfa. . . . Babahw iteka!"
+        "content": ". . . . nta n’ abagipfa. . . . Babahw’ iteka!"
       },
       {
         "type": "verse",
         "number": 9,
-        "content": ". . . . ni hw i wanyu se?. . . . Uzatahayo?"
+        "content": ". . . . ni hw’ iwanyu se?. . . . Uzatahayo?"
       },
       {
         "type": "verse",
         "number": 10,
-        "content": ". . . . nanjye ndajyayo!. . . . Bamp’ ikibanza"
+        "content": ". . . . nanjye ndajyayo!. . . . Bamp’ ikibanza."
       },
       {
         "type": "verse",
@@ -13547,31 +13547,32 @@ export const songs: Song[] = [
     "key": "sol dièse",
     "references": [{"codes":"U.185"}, {"codes":"G.B. 562"}, {"codes":"F.488"}],
     "sharedMelody": [212],
+    "origin": "Rwanda",
     "body": [
       {
         "type": "verse",
         "number": 1,
-        "content": "Iyi si turimo—N’ iy’ ibyago\nN’ iy’ umubabaro—N’ amakuba;\nIsi nshya tujyamo,\nYo n’ iy’ igikundiro\nN’ iy’ umunezero—N’ amahoro"
+        "content": "Iyi si turimo—N’ iy’ ibyago\nN’ iy’ umubabaro—N’ amakuba;\nIsi nshya tujyamo,\nYo n’ iy’ igikundiro\nN’ iy’ umunezero—N’ amahoro."
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Kukw ari ho Yesu—Atunganya,\nAri hw azajyana—Abantu be\nAbo yikuriye\nMu bise by’ urupfu rwe,\nAbo yikirije,—Bakab’ abe"
+        "content": "Kukw’ ari ho Yesu—Atunganya,\nAri hw’ azajyana—Abantu be\nAbo yikuriye\nMu bise by’ urupfu rwe,\nAbo yikirije,—Bakab’ abe."
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "Yemw’ abakijijwe—N’ amaraso\nMwaneshej’ ibyaha—Kubwa Yesu,\nMuhore mukunda\nUmuremyi w’ ijuru,\nMuhore mwifuza—Kuzabayo"
+        "content": "Yemw’ abakijijwe—N’ amaraso\nMwaneshej’ ibyaha—Kubwa Yesu,\nMuhore mukunda\nUmuremyi w’ ijuru,\nMuhore mwifuza—Kuzabayo."
       },
       {
         "type": "verse",
         "number": 4,
-        "content": "Nimuze, twibuke—Ababayo:\nNta byaha bagira; n’ ab’ Imana\nNatw’ abakijijwe\nDukund’ Umucunguzi,\nTunezerenye ko—Tuzab’ i We"
+        "content": "Nimuze, twibuke—Ababayo:\nNta byaha bagira; n’ ab’ Imana\nNatw’ abakijijwe\nDukund’ Umucunguzi,\nTunezererwe ko—Tuzab’ i We."
       },
       {
         "type": "verse",
         "number": 5,
-        "content": "Nimuze, tugire—Umutima\nUzinukw’ iyi si—Y’ umwijima,\nKukw abari mw isi\nBataz’ Umucunguzi,\nBatandukanijwe—N’ Uwiteka"
+        "content": "Nimuze, tugire—Umutima\nUzinukw’ iyi si—Y’ umwijima,\nKukw’ abari mw’ isi\nBataz’ Umucunguzi,\nBatandukanijwe—N’ Uwiteka."
       }
     ]
   },
@@ -13587,26 +13588,26 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Twebw’ abasiganirwa\nAho dutegekwa,\nTwitegey’ ururembo\nTuza gutahamo"
+        "content": "Twebw’ abasiganirwa\nAho dutegekwa,\nTwitegey’ ururembo\nTuza gutahamo."
       },
       {
         "type": "chorus",
-        "content": "Urwo rurembo rwera\nN’ ibirimo byose\nByubatswe n’ izahabu\nZirabagirana"
+        "content": "Urwo rurembo rwera\nN’ ibirimo byose\nByubatswe n’ izahabu\nZirabagirana."
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Reka mbaganirire\nIbiri muri rwo,\nMumeny’ ibyiza byarwo,\nMurwifuze namwe"
+        "content": "Reka mbaganirire\nIbiri muri rwo,\nMumeny’ ibyiza byarwo,\nMurwifuze namwe."
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "Urupfu ntirubayo,\nNta no kunanirwa,\nNta mbeho, nta n’ izuba,\nNta ndwara, nta byago"
+        "content": "Urupfu ntirubayo,\nNta no kunanirwa,\nNta mbeho, nta n’ izuba,\nNta ndwara, nta byago."
       },
       {
         "type": "verse",
         "number": 4,
-        "content": "Udakijijwe wese\nNtabw’ azatahamo,\nKukw azahezwa hanze\nHamwe na Satani"
+        "content": "Udakijijwe wese\nNtabw’ azatahamo,\nKukw’ azahezwa hanze\nHamwe na Satani."
       },
       {
         "type": "verse",
@@ -13616,25 +13617,25 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 6,
-        "content": "Musig’ iby’ ino mw isi\nBitazahoraho,\nMwiyegurire Yesu,\nUmwami w’ ijuru"
+        "content": "Musig’ iby’ ino mw’ isi\nBitazahoraho,\nMwiyegurire Yesu,\nUmwami w’ ijuru."
       }
     ]
   },
   {
     "number": 401,
-    "name": "Iri joro, yemwe bakristo mwese",
+    "name": "Iri joro, yemwe bakirisito mwese",
     "url": "https://indirimbo.rw/song/gushimisha/401",
     "key": "fa",
     "body": [
       {
         "type": "verse",
         "number": 1,
-        "content": "Iri joro, yemwe bakristo mwese,\nTurabibuts’ Umwana w’ Imana,\nUko yaje kuducungura twese,\nNgw Iman’ izadukure mu byaha\nAbo mw isi bose banezerewe\nIri joro, bibuk’ Umukiza\nMupfukame, mushim’ Umucunguzi!\n|:Tunezerwe, tunezerwe twese!:|x2"
+        "content": "Iri joro, yemwe bakirisito mwese,\nTurabibuts’ Umwana w’ Imana,\nUko yaje kuducungura twese,\nNgw’ Iman’ izadukure mu byaha\nAbo mw’ isi bose banezerewe\nIri joro, bibuk’ Umukiza\nMupfukame, mushim’ Umucunguzi!\n|:Tunezerwe, tunezerwe twese!:|x2"
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Kwizigira kwacu, bakristo mwese,\nKudutere guhimbaz’ Umwami;\nInyenyeri y’ iracyaka kw ijuru\nAhw abanyabwenge bayibonye\nUwo Mwami yashyizwe mu muvure:\nMubimenye, rubanda mwese mwe!\nMunezerwe kukw Iman’ ibikiza\n|:Munezerwe, mwambaz’ uwo Mwami!:|x2"
+        "content": "Kwizigira kwacu, bakirisito mwese,\nKudutere guhimbaz’ Umwami;\nInyenyeri y’ iracyaka kw’ ijuru\nAhw’ abanyabwenge bayibonye\nUwo Mwami yashyizwe mu muvure:\nMubimenye, rubanda mwese mwe!\nMunezerwe kukw’ Iman’ ibakiza\n|:Munezerwe, mwambaz’ uwo Mwami!:|x2"
       },
       {
         "type": "verse",
@@ -13653,17 +13654,17 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Ijwi ryumviswe n’ abantu\nRibatunguye, riti:\nShimwa, Mana: kuzwa mw isi\nAmahor’ abe bose!\nMbes’ izo ndirimbo twumva\nZitangaza n’ iza he?\nBungeri, n’ abamalayika\nBababwir’ Ubutumwa"
+        "content": "Ijwi ryumviswe n’ abantu\nRibatunguye, riti:\nShimwa, Mana: kuzwa mw’ isi\nAmahor’ abe hose!\nMbes’ izo ndirimbo twumva\nZitangaza n’ iza he?\nBungeri, n’ abamalayika\nBababwir’ Ubutumwa."
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Uw’ iyi si yatabaje\nKuko yagwij’ ibyago,\nKuv’ igihe yikoreye\nUmutwaro w’ ibyaha,\nUmukiza wahanuwe\nWadusezeranijwe,\nUwiringirwa by’ ukuri\nNon’ aratuvukiye"
+        "content": "Uw’ iyi si yatabaje\nKuko yagwij’ ibyago,\nKuv’ igihe yikoreye\nUmutwaro w’ ibyaha,\nUmukiza wahanuwe\nWadusezeranijwe,\nUwiringirwa by’ ukuri\nNon’ aratuvukiye."
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "Shimwa, Mana! Kuzwa mw isi!\nAmahor’ abe hose!\nUrukundo n’ amahoro\nBiraduhishuriwe\nHamwe n’ intumwa z’ Imana,\nTwese turangurure,\nDushime no gushimisha\nImpano y’ Umukiza"
+        "content": "Shimwa, Mana! Kuzwa mw’ isi!\nAmahor’ abe hose!\nUrukundo n’ amahoro\nBiraduhishuriwe\nHamwe n’ Intumwa z’ Imana,\nTwese turangurure,\nDushime no gushimisha\nImpano y’ Umukiza."
       }
     ]
   },
@@ -13678,55 +13679,55 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Nyenyeri yo mu museke,\nUbonets’ uri kw ijuru,\nUr’ umucy’ utuvira\nTumurikir’ imitima,\nUtweyurir’ umwijima\nUkunda kuba mw isi"
+        "content": "Nyenyeri yo mu museke,\nUbonets’ uri kw’ ijuru,\nUr’ umucy’ utuvira\nTumurikir’ imitima,\nUtweyurir’ umwijima\nUkunda kuba mw’ isi."
       },
       {
         "type": "chorus",
-        "content": "Mwami, Mwana—w’ Uwiteka,\nMuri Wowe, —har’ umucyo:\nJy’ udushorera, Mukiza"
+        "content": "Mwami, Mwana—W’ Uwiteka,\nMuri Wowe, —Har’ umucyo:\nJy’ udushorera, Mukiza."
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Ni wowe, Yesu, wanshatse\nMu mwijima wa Satani,\nUbwo nari muri wo,\nWowe, Mucunguzi wanjye,\nWankuye mu bwenge buke\nKubw’ urukundo rwawe"
+        "content": "Ni Wowe, Yesu, wanshatse\nMu mwijima wa Satani,\nUbwo nari muri wo.\nWowe, Mucunguzi wanjye,\nWankuye mu bwenge buke\nKubw’ urukundo rwawe."
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "Wiyambuy’ icyubahiro,\nWigira nk’ umugaragu\nUtagir’ agaciro\nUhorw’ ibyaha nakoze,\nMpeshw’ amahoro n’ ubuntu\nN’ urupfu rwawe, Yesu"
+        "content": "Wiyambuy’ icyubahiro,\nWigira nk’ umugaragu\nUtagir’ agaciro\nUhorw’ ibyaha nakoze,\nMpeshw’ amahoro n’ ubuntu\nN’ urupfu rwawe, Yesu."
       },
       {
         "type": "verse",
         "number": 4,
-        "content": "Mucunguzi, mbane nawe,\nNjye nkwizeran’ umurava:\nUz’ intege nke zanjye;\nNjye nkor’ iby’ ushaka byose\nNon’ unshunshumurireho\nUmwuka wawe Wera"
+        "content": "Mucunguzi, mbane nawe,\nNjye nkwizeran’ umurava:\nUz’ intege nke zanjye;\nNjye nkor’ iby’ ushaka byose\nNon’ unshunshumurireho\nUmwuka wawe Wera."
       }
     ]
   },
   {
     "number": 404,
-    "name": "Yesu Krist’ agiye kuza",
+    "name": "Yesu Kirisit’ agiye kuza",
     "url": "https://indirimbo.rw/song/gushimisha/404",
-    "key": "mi",
+    "key": "sol",
     "references": [{"codes":"F.362"}],
     "body": [
       {
         "type": "verse",
         "number": 1,
-        "content": "Yesu Krist’ agiye kuza:\nTubyuke, ben’ Imana\nIgihe cye kiri hafi:\n|:Umwam’ azaboneka.:|x2"
+        "content": "Yesu Kirisit’ agiye kuza:\nTubyuke, ben’ Imana\nIgihe cye kiri hafi:\n|:Umwam’ azaboneka.:|x2"
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Aje kwimana n’ abera\nNo gukiz’ Itorero\nNi W’ uzaryambik’ ikamba\n|:Ry’ ubwiza budashira.:|x2"
+        "content": "Aje kwimana n’ abera\nNo gukiz’ Itorero,\nNi W’ uzaryambik’ ikamba\n|:Ry’ ubwiza budashira.:|x2"
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "Ntutinye, mukumbi muto:\nUkundwa n’ Imana, So;\nUmusaraba wa Yesu\n|:Ni wo bendera yawe.:|x2"
+        "content": "Ntutinye, mukumbi muto:\nUkundwa n’ Imana, So;\nUmusaraba wa Yesu\n|:Ni wo bendera ryawe.:|x2"
       },
       {
         "type": "verse",
         "number": 4,
-        "content": "Abo mw isi ni bakwanga,\nBiguhesh’ umugisha;\nUrukundo no kwizera\n|:Bizaguha kunesha.:|x2"
+        "content": "Abo mw’ isi nibakwanga,\nBiguhesh’ umugisha;\nUrukundo no kwizera\n|:Bizaguha kunesha.:|x2"
       }
     ]
   },
@@ -13740,7 +13741,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Dor’ is’ ukunt’ ikwifuza:\nMukiz’ iragukumbura!\nUmv’ uko bagutakira,\nNgo n’ iki kigutindije?\nUzaza ryari, Mucunguzi,\nWime bwa bwami budashira,\nNgw ibyaremwe byose byishime?\nIcyamp’ ukaz’ udatinze!"
+        "content": "Dor’ is’ ukunt’ ikwifuza:\nMukiz’ iragukumbura!\nUmv’ uko bagutakira,\nNgo n’ iki kigutindije?\nUzaza ryari, Mucunguzi,\nWime bwa bwami budashira,\nNgw’ ibyaremwe byose byishime?\nIcyamp’ ukaz’ udatinze!"
       },
       {
         "type": "chorus",
@@ -13754,7 +13755,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 3,
-        "content": "Satani n’ abadayimoni\nBazahunga mu maso he,\nAb’ isi b’ abagurano,\nAzaza ngw ababature!\nKand’ amahor’ azatwar’ isi;\nAzac’ intambara, zishire,\nAhindur’ ibi byose bishya\nIcyamp’ akaz’ adatinze!"
+        "content": "Satani n’ abadayimoni\nBazahunga mu maso he.\nAb’ isi b’ abagurano,\nAzaza ngw’ ababature!\nKand’ amahor’ azatwar’ isi;\nAzac’ intambara, zishire,\nAhindur’ ibi byose bishya\nIcyamp’ akaz’ adatinze!"
       },
       {
         "type": "verse",
@@ -13768,33 +13769,32 @@ export const songs: Song[] = [
     "name": "Jyan’ umucyo mur’ Afurika",
     "url": "https://indirimbo.rw/song/gushimisha/406",
     "key": "sol",
-    "sharedMelody": [261],
     "origin": "Zulu",
     "body": [
       {
         "type": "verse",
         "number": 1,
-        "content": "Jyan’ umucyo mur’ Afurika!\nGend’ uyimaremw umwijima!\nBwir’ abantu bose barimo\nYuko Yes’ akiza, —Ko yagukijije\nNi We Mwami; —Ni We Mwami:\nNi We Mana—Ijy’ ikiz’ abanyabyaha\n(twebw’ abanyabyaha)"
+        "content": "Jyan’ umucyo mur’ Afurika!\nGend’ uyimaremw’ umwijima!\nBwir’ abantu bose barimo\nYuko Yes’ akiza, —Ko yagukijije\nNi We Mwami; —Ni We Mwami:\nNi We Mana—Ijy’ ikiz’ abanyabyaha\n(twebw’ abanyabyaha)"
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Mbese, mur’ Afirika hose,\nKo harimw umwijima mwinshi?\nNone kugira ng’ ushiremo,\nYes’ aragutumye—Kuvug’ Ubutumwa\nWiceceka!—Wiceceka!\nJyan’ umucyo—Umurikir’ Afirika\n(abo mw Afurika)"
+        "content": "Mbese, mur’ Afurika hose,\nKo harimw’ umwijima mwinshi?\nNone kugira ng’ ushiremo,\nYes’ aragutumye—Kuvug’ Ubutumwa\nWiceceka!—Wiceceka!\nJyan’ umucyo—Umurikir’ Afurika\n(abo mw’ Afurika)"
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "Harihw ingororano nziza\nYesu yiteguye gutanga:\nAzazih’ umuntu witanze\nNgw avug’ Ubutumwa, —Ngw ajyane n’ umucyo\nReba Rwanda!—Reba Rwanda!\nIcyibaza: —N’ ik’ i Rwanda ikubaza?\n(Mbe, n’ ik’ ikubaza?)"
+        "content": "Harihw’ ingororano nziza\nYesu yiteguye gutanga:\nAzazih’ umuntu witanze\nNgw’ avug’ Ubutumwa, —Ngw’ ajyane n’ umucyo\nReba Rwanda!—Reba Rwanda!\nIcyibaza: —N’ ik’ i Rwanda ikubaza?\n(Mbe, n’ ik’ ikubaza?)"
       },
       {
         "type": "verse",
         "number": 4,
-        "content": "Reba Yes’ Umwana w’ Imana\nYari mw ijuru hamwe na Se;\nMaz’ abonye tugiye gupfa,\nAva mu bwiza bwe, —Aza mur’ iyi si,\nNi ko gupfa; —Ni ko gupfa\nUrw’ isoni—Rwo ku musaraba mubi\n(ari twebw’ azize)"
+        "content": "Reba Yes’ Umwana w’ Imana\nYari mw’ ijuru hamwe na Se;\nMaz’ abonye tugiye gupfa,\nAva mu bwiza bwe, —Aza mur’ iyi si,\nNi ko gupfa; —Ni ko gupfa\nUrw’ isoni—Rwo ku musaraba mubi\n(ari twebw’ azize)"
       },
       {
         "type": "verse",
         "number": 5,
-        "content": "Mwami Yesu, nsabye k’ umfasha,\nUkankiz’ ibyaha bindushya,\nBigatuma ntabasha rwose Kuvuga\nK’ ukiza, —Ngo nkuber’ intumwa\nItatumwe—Itatumwe\nN’ abakuru, —Itumwe n’ Uwampfiriye\n(ker’ i Gologota)"
+        "content": "Mwami Yesu, nsabye k’ umfasha,\nUkankiz’ ibyaha bindushya,\nBigatuma ntabasha rwose\nKuvuga k’ ukiza, —Ngo nkuber’ intumwa\nItatumwe—Itatumwe\nN’ abakuru, —Itumwe n’ Uwampfiriye\n(ker’ i Gologota)"
       }
     ]
   },
@@ -13808,21 +13808,21 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Umurimo wacu—Ni mwiza cyane:\nDushakire Yesu—Abazimiye\nIyo babonetse, —Abo mw ijuru\nBajya baririmba, —Bat’ Aratsinze"
+        "content": "Umurimo wacu—Ni mwiza cyane:\nDushakire Yesu—Abazimiye\nIyo babonetse, —Abo mw’ ijuru\nBajya baririmba, —Bat’ Aratsinze."
       },
       {
         "type": "chorus",
-        "content": "Uyu murimo ni mwiza;\nN’ Umwami Yesu ntahwema\nDushishikare dukore:\nNi W’ uduter’ imbaraga"
+        "content": "Uyu murimo ni mwiza;\nN’ Umwami Yesu ntahwema\nDushishikare dukore:\nNi W’ uduter’ imbaraga."
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Uwitek’ ashimirw’—Umucunguzi\nWadutoye twese—Ngo tube benshi\nTur’ ab’ intege nke: —Tujye twizera,\nTwe kugir’ ubute—Tumukorera"
+        "content": "Uwitek’ ashimirw’—Umucunguzi\nWadutoye twese—Ngo tube benshi\nTur’ ab’ intege nke: —Tujye twizera,\nTwe kugir’ ubute—Tumukorera."
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "Uyu murimo we—Tuwuhoremo:\nTwibuk’ izo mbuto, —Tuzibagare!\nNyir’ ibisarurwa—Yaradutumye:\nTuzagororerwa—Tuzimuritse"
+        "content": "Uyu murimo we—Tuwuhoremo:\nTwibuk’ izo mbuto, —Tuzibagare!\nNyir’ ibisarurwa—Yaradutumye:\nTuzagororerwa—Tuzimuritse."
       },
       {
         "type": "verse",
@@ -13842,31 +13842,31 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Abakijijwe mwese,\nAbo dufatanije.\nMuze none twibaze\nIbyo twakora"
+        "content": "Abakijijwe mwese,\nAbo dufatanije,\nMuze none, twibaze\nIbyo twakora."
       },
       {
         "type": "chorus",
-        "content": "Abakunzi ba Yesu,\nNkuko yadukijije,\nNi ko bidukwiriye\nKwamamaz’ ibye"
+        "content": "Abakunzi ba Yesu,\nNkuko yadukijije,\nNi ko bidukwiriye\nKwamamaz’ ibye."
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Igihe kizagera,\nIman’ itwibarize\nAb’ iwacu mu rugo\nN’ abaturanyi"
+        "content": "Igihe kizagera,\nIman’ itwibarize\nAb’ iwacu mu rugo\nN’ abaturanyi."
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "Nuko, tubageremo,\nTubabwir’ ibya Yesu,\nKand’ Umwuka w’ Imana\nAdukoreshe"
+        "content": "Nuko, tubageremo,\nTubabwir’ ibya Yesu,\nKand’ Umwuka w’ Imana\nAdukoreshe."
       },
       {
         "type": "verse",
         "number": 4,
-        "content": "Dor’ abadakijijwe\nBaragwiriye bose:\nBazakizwa bate se,\nBataburiwe?"
+        "content": "Dor’ abadakijijwe\nBaragwiriye hose:\nBazakizwa bate se,\nBataburiwe?"
       },
       {
         "type": "verse",
         "number": 5,
-        "content": "Reka tubasabire,\nKandi tubabwirize,\nBene wacu bakizwe\nYes’ ashimishwe"
+        "content": "Reka tubasabire,\nKandi tubabwirize,\nBene wacu bakizwe,\nYes’ ashimishwe."
       }
     ]
   },
@@ -13895,7 +13895,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 4,
-        "content": "Hataboneka muri twe\nUvuga kw ananiwe!\nUdushoboza ni Yesu\nGukund’ ibyiza byose\nDukor’ iyo mirimo ye\nN’ urukundo n’ umwete,\nMaz’ ishize, tuzavuge,\nTuti: Mwam’ utwakire!"
+        "content": "Hataboneka muri twe\nUvuga kw’ ananiwe!\nUdushoboza ni Yesu\nGukund’ ibyiza byose\nDukor’ iyo mirimo ye\nN’ urukundo n’ umwete,\nMaz’ ishize, tuzavuge,\nTuti: Mwam’ utwakire!"
       }
     ]
   },
@@ -13905,32 +13905,33 @@ export const songs: Song[] = [
     "url": "https://indirimbo.rw/song/gushimisha/410",
     "key": "do",
     "references": [{"codes":"U.27"}, {"codes":"R.599"}, {"codes":"AM.656"}],
+    "origin": "Budage",
     "body": [
       {
         "type": "verse",
         "number": 1,
-        "content": "Yesu, ni Wowe dushima:\nWatuguz’ amaraso yawe\nCya gihe wadupfiraga\nImibiri n’ imitima\nN’ iyawe kubw’ ubuntu bwawe\nBuduhay’ ubukiriro\nNone tur’ abawe—Kuko wadutoye;\nTugushime, —Udukere, Mucyo wacu,\nTwe kuguma mu mwijima"
+        "content": "Yesu, ni Wowe dushima:\nWatuguz’ amaraso yawe\nCya gihe wadupfiraga\nImibiri n’ imitima\nN’ iyawe kubw’ ubuntu bwawe\nBuduhay’ ubukiriro\nNone tur’ abawe—Kuko wadutoye;\nTugushime, —Udukere, Mucyo wacu,\nTwe kuguma mu mwijima."
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Twebwe si twe twagushatse:\nNi Wow’ ubwawe wadukunze\nKubw’ ubuntu bwawe bwinshi\nTwebwe nta ntege dufite:\nNta wabasha kugukorera,\nUtamuhay’ imbaraga,\nYobor’ imitima! —Tujyane kwa Data\nMu bwami bwe: —Ab’ ukuri babushaka\nNtibanga gusuzugurwa"
+        "content": "Twebwe si twe twagushatse:\nNi Wow’ ubwawe wadukunze\nKubw’ ubuntu bwawe bwinshi\nTwebwe nta ntege dufite:\nNta wabasha kugukorera,\nUtamuhay’ imbaraga.\nYobor’ imitima! —Tujyane kwa Data\nMu bwami bwe: —Ab’ ukuri babushaka\nNtibanga gusuzugurwa."
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "Garagaz’ ubuntu bwawe\nKu bataz’ ubwami bw’ Imana,\nBigumiye mu mwijima\nKera kose ntibumvise\nUbutumwa butunezeza\nBukesh’ imitima yacu\nNone, wategetse—Umucyo w’ ukuri\nNg’ uboneke. —Mwami Yesu, tuyobore,\nUtwerek’ inzira yawe"
+        "content": "Garagaz’ ubuntu bwawe\nKu bataz’ ubwami bw’ Imana,\nBigumiye mu mwijima\nKera kose ntibumvise\nUbutumwa butunezeza\nBukesh’ imitima yacu\nNone, wategetse—Umucyo w’ ukuri\nNg’ uboneke. —Mwami Yesu, tuyobore,\nUtwerek’ inzira yawe."
       },
       {
         "type": "verse",
         "number": 4,
-        "content": "Ibisarurwa ni byinshi,\nAbasaruzi ni bakeya:\nTum’ abagusarurira!\nDuhatwe n’ ubuntu bwawe\nGuhamagar’ abantu benshi,\nBahabw’ ibyiza by’ Imana\nUwemerwa wese—Mu bwami bw’ Imana\nArahirwa; —Anezezwa n’ amahoro\nAzagir’ iteka ryose"
+        "content": "Ibisarurwa ni byinshi,\nAbasaruzi ni bakeya:\nTum’ abagusarurira!\nDuhatwe n’ ubuntu bwawe\nGuhamagar’ abantu benshi,\nBahabw’ ibyiza by’ Imana\nUwemerwa wese—Mu bwami bw’ Imana\nArahirwa; —Anezezwa n’ amahoro\nAzagir’ iteka ryose."
       }
     ]
   },
   {
     "number": 411,
-    "name": "Ayi Data wo mw ijuru",
+    "name": "Ayi Data wo mw’ ijuru",
     "url": "https://indirimbo.rw/song/gushimisha/411",
     "key": "mi bémol",
     "references": [{"codes":"U.162"}, {"codes":"H.496"}],
@@ -13939,27 +13940,27 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Ayi Data wo mw ijuru,\nTur’ abasaruzi,\nUbakure muri twe\nBabone kugenda,\nBavuge Yesu cyane\nKo yaducunguye,\nKw ari We Mana yacu\nIrokor’ ab’ isi."
+        "content": "Ayi Data wo mw’ ijuru,\nTor’ abasaruzi,\nUbakure muri twe\nBabone kugenda,\nBavuge Yesu cyane\nKo yaducunguye,\nKw’ ari We Mana yacu\nIrokor’ ab’ isi."
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Yaguherey’ ubuntu;\nJy’ utangir’ ubundi!\nIbyo dufite byose\nBikomok’ ahw iri\nTwemeze cyane rwose,\nMucunguzi wacu,\nGutumwa nawe hose\nMu bo wapfiriye."
+        "content": "Yaguherey’ ubuntu;\nJy’ utangir’ ubundi!\nIbyo dufite byose\nBikomok’ ahw’ iri\nTwemeze cyane rwose,\nMucunguzi wacu,\nGutumwa nawe hose\nMu bo wapfiriye."
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "Mukiza wacu Yesu,\nUtwuzuz’ Umwuka,\nMwami tukwigireho,\nNkuko wagendaga\nTwe kub’ abanyabute,\nDushishikarire\nGukor’ ibyo tubwirwa\nN’ Iman’ ihoraho."
+        "content": "Mukiza wacu Yesu,\nUtwuzuz’ Umwuka.\nMwami tukwigireho,\nNkuko wagendaga\nTwe kub’ abanyabute,\nDushishikarire\nGukor’ ibyo tubwirwa\nN’ Iman’ ihoraho."
       },
       {
         "type": "verse",
         "number": 4,
-        "content": "Reb’ igihugu cyacu,\nUko barimbuka!\nNtubabazwa n’ i wanyu,\nAkaga barimo?\nSatan’ Umwami wabo\nArabazitiye,\nAshaka ko babana\nMur’ urya murimo."
+        "content": "Reb’ igihugu cyacu,\nUko barimbuka!\nNtubabazwa n’ iwanyu,\nAkaga barimo?\nSatan’ Umwami wabo\nArabazitiye,\nAshaka ko babana\nMur’ urya murimo."
       },
       {
         "type": "verse",
         "number": 5,
-        "content": "Induru ziravuze,\nUbatabar’ ubu!\nN’ ucogozwa n’ iby’ isi,\nBabwirwa na nde se?\nTang’ umubiri wawe\nN’ ingingo n’ ubwenge,\nUbone gutabara\nAbo yapfiriye."
+        "content": "Induru ziravuze,\nUbatabar’ ubu!\nNucogozwa n’ iby’ isi,\nBabwirwa na nde se?\nTang’ umubiri wawe\nN’ ingingo n’ ubwenge,\nUbone gutabara\nAbo yapfiriye."
       },
       {
         "type": "verse",
@@ -13969,7 +13970,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 7,
-        "content": "Ijwi ry’ Umwami Yesu\nRirakubwira ngo:\nJya mu mahanga yose,\nUvug’ ibya Yesu,\nBabyarw’ ubwa kabiri\nYes’ abarokore,\nBabatizwe n’ amazi\nN’ Umwuka Wera de."
+        "content": "Ijwi ry’ Umwami Yesu\nRirakubwira ngo:\nJya mu mahanga yose,\nUvug’ ibya Yesu,\nBabyarw’ ubwa kabiri,\nYes’ abarokore,\nBabatizwe n’ amazi\nN’ Umwuka Wera de."
       }
     ]
   },
@@ -13983,7 +13984,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Isi yos’ iririmbe—Ibitangaza\nUmukiza wa twese—Yadukoreye.\nAmahang’ ukw angana\nYos’ asingize Yesu!"
+        "content": "Isi yos’ iririmbe—Ibitangaza\nUmukiza wa twese—Yadukoreye.\nAmahang’ ukw’ angana\nYos’ asingize Yesu!"
       },
       {
         "type": "verse",
@@ -14008,7 +14009,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 6,
-        "content": "Amahanga yo mwisi—Yos’ ukw angana\nYemer’ Umucunguzi,—Amuyoboke;\nAbakijijwe bose\nBamusingiz’ iteka."
+        "content": "Amahanga yo mwisi—Yos’ ukw’ angana\nYemer’ Umucunguzi,—Amuyoboke;\nAbakijijwe bose\nBamusingiz’ iteka."
       }
     ]
   },
@@ -14022,7 +14023,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Intumwa z’ Umwami Yesu\nZababarijwe mw isi;\nZahow’izina rye ryera,\nBazibambish’ amahwa."
+        "content": "Intumwa z’ Umwami Yesu\nZababarijwe mw’ isi;\nZahow’ izina rye ryera,\nBazibambish’ amahwa."
       },
       {
         "type": "chorus",
@@ -14046,12 +14047,12 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 5,
-        "content": "Peter’ ubw’ amwihakanye,\nYumv’ inkoko zibitse;\nNukw aricuz’ ararira;\nMaz’ arababarirwa."
+        "content": "Peter’ ubw’ amwihakanye,\nYumv’ inkoko zibitse;\nNukw’ aricuz’ ararira;\nMaz’ arababarirwa."
       },
       {
         "type": "verse",
         "number": 6,
-        "content": "Twemere kuvug’ ukuri\nHagati y’ abanzi be;\nTubabibemo n’ imbuto\nYesu yatubibyemo."
+        "content": "Twemere kuvug’ ukuri\nHagati y’ abanzi be;\nTubabibemo n’ imbuto\nYesu yatubibyemo!"
       },
       {
         "type": "verse",
@@ -14061,7 +14062,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 8,
-        "content": "Mwizerwa, genda wishima:\nUzagera mw ijuru!\nUzambikw’ ikamba ryera:\nNta rupfu rugerayo!"
+        "content": "Mwizerwa, genda wishima:\nUzagera mw’ ijuru!\nUzambikw’ ikamba ryera:\nNta rupfu rugerayo!"
       }
     ]
   },
@@ -14081,17 +14082,17 @@ export const songs: Song[] = [
       },
       {
         "type": "chorus",
-        "content": "Tugende mu misozi,\nTubabwir’ ibya Yesu:\nMaze, na bo bakizwe\nBe kujya mu muriro,"
+        "content": "Tugende mu misozi,\nTubabwir’ ibya Yesu:\nMaze, na bo bakizwe,\nBe kujya mu muriro."
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Isi yacu yuzuye\nAgahinda n’ ibyaha;\nSatani yagwijije\nAbo yahumishye."
+        "content": "Isi yacu yuzuye\nAgahinda n’ ibyaha;\nSatani yagwijije\nAbo yahumishije."
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "Bene wacu bo mu ngo\nNtabwo bazi Krisito:\nBaribaz’ ukw ameze\nNo gukizw’ icy’ ari cyo."
+        "content": "Bene wacu bo mu ngo\nNtabwo bazi Kirisito:\nBaribaz’ ukw’ ameze\nNo gukizw’ icy’ ari cyo."
       },
       {
         "type": "verse",
@@ -14101,12 +14102,12 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 5,
-        "content": "Kand’ abishushanije\nNtibazajya mw ijuru,\nKerets’ abakijijwe,\nBuhagijw’ amaraso."
+        "content": "Kand’ abishushanije\nNtibazajya mw’ ijuru,\nKerets’ abakijijwe,\nBuhagijw’ amaraso."
       },
       {
         "type": "verse",
         "number": 6,
-        "content": "Abafit’ idini nsa,\nBakayoberwa Yesu,\nNi bo batubabaza:\nNtibazajya mw ijuru!"
+        "content": "Abafit’ idini nsa,\nBakayoberwa Yesu,\nNi bo batubabaza:\nNtibazajya mw’ ijuru!"
       },
       {
         "type": "verse",
@@ -14116,7 +14117,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 8,
-        "content": "Nanjy’ Iman’ inkomeze,\nNe kujya mubabaza;\nNukw amfash’ anyobore,\nNite ku rukundo rwe."
+        "content": "Nanjy’ Iman’ inkomeze,\nNe kujya mubabaza;\nNukw’ amfash’ anyobore,\nNite ku rukundo rwe."
       }
     ]
   },
@@ -14131,7 +14132,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Turashim’ Imana yuko twavukiye\nKu ngoma y’ Umwami Yesu, Nyir’ imbabazi\nIyo tuvuka ku ngoma ya Satani,\nNone tuba twihebye,"
+        "content": "Turashim’ Imana yuko twavukiye\nKu ngoma y’ Umwami Yesu, Nyir’ imbabazi\nIyo tuvuka ku ngoma ya Satani,\nNone tuba twihebye."
       },
       {
         "type": "chorus",
@@ -14140,7 +14141,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 2,
-        "content": "None baba badutapfunir’ itabi,\nN’ amajosi n’ amaboko byuzuy’ impigi:\nByos’ Umwami Yesu yabidukuyeho,\nNukw aduh’ amahoro."
+        "content": "None baba badutapfunir’ itabi,\nN’ amajosi n’ amaboko byuzuy’ impigi:\nByos’ Umwami Yesu yabidukuyeho,\nNukw’ aduh’ amahoro."
       },
       {
         "type": "verse",
@@ -14177,7 +14178,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 4,
-        "content": "Uraryoherwa n’ ibyo mw ijuru,\nUtaretse gushima."
+        "content": "Uraryoherwa n’ ibyo mw’ ijuru.\nUtaretse gushima."
       },
         {
         "type": "verse",
@@ -14204,12 +14205,12 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 2,
-        "content": "|:Sinkinyeganyega,\nKukw ankomeza.:|x2"
+        "content": "|:Sinkinyeganyega,\nKukw’ ankomeza.:|x2"
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "|:No mu cyi, sinuma,\nNtewe muri We.:|x2"
+        "content": "|:No mu cyi, sinuma.\nNtewe muri We.:|x2"
       },
       {
         "type": "verse",
@@ -14246,12 +14247,12 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 2,
-        "content": "|:Satan’ ampuh’ anzimye? ’ Shwi!\nYesu ngo, Murika!:|x2"
+        "content": "|:Satan’ ampuh’ anzimye? ’Shwi!\nYesu ngo, Murika!:|x2"
       },
       {
         "type": "verse",
         "number": 3,
-        "content": "|:Ntwikirwe mu gitebo? ’ Shwi\nYesu ngo, Murika!:|x2"
+        "content": "|:Ntwikirwe mu gitebo? ’Shwi\nYesu ngo, Murika!:|x2"
       },
       {
         "type": "verse",
@@ -14280,7 +14281,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 2,
-        "content": "Nukw abaz’ umwambari\nW’ umuhungu muto,\nAt’ Uriya mutindi,\nUz’ i wabo, mbese?\nUnd’ aramusubiza,\nAti: Ye, ndahazi:\nAba mu kirorero\nCyo hirya y’ umusozi."
+        "content": "Nukw’ abaz’ umwambari\nW’ umuhungu muto,\nAt’ Uriya mutindi,\nUz’ iwabo, mbese?\nUnd’ aramusubiza,\nAti: Ye, ndahazi:\nAba mu kirorero\nCyo hirya y’ umusozi."
       },
       {
         "type": "verse",
@@ -14290,7 +14291,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 4,
-        "content": "Nyum’ umwan’ ariheba,\nAtakir’ Umwami,\nAt’ Imbeh’ iranyishe:\nBiramera bite?\nNukw aramubwir’ ati:\nJy’ ushing’ aho mvuye:\nUbunyinya bw’ imbeho\nNtabwo buribukwice!"
+        "content": "Nyum’ umwan’ ariheba,\nAtakir’ Umwami,\nAt’ Imbehw’ iranyishe:\nBiramera bite?\nNukw’ aramubwir’ ati:\nJy’ ushing’ aho mvuye:\nUbunyinya bw’ imbeho\nNtabwo buri bukwice!"
       },
       {
         "type": "verse",
@@ -14339,12 +14340,12 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 6,
-        "content": "Mw Egiputa, yarafunzwe;\nIherez’ arafungurwa—neza."
+        "content": "Mw’ Egiputa, yarafunzwe;\nIherez’ arafungurwa—neza."
       },
       {
         "type": "verse",
         "number": 7,
-        "content": "Abon’ ukw arotorera\nUmwami waho, Farawo—koko."
+        "content": "Abon’ ukw’ arotorera\nUmwami waho, Farawo—koko."
       },
       {
         "type": "verse",
@@ -14364,7 +14365,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 11,
-        "content": "Iherezo, barihana,\nNukw arabababarira—rwose."
+        "content": "Iherezo, barihana,\nNukw’ arabababarira—rwose."
       },
       {
         "type": "verse",
@@ -14399,12 +14400,12 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Nguhaye, Data wera,\nUyu mwaka wose,\nNgo mbone kub’ uwawe\nMu bibaho byose\nSinasaba kw ibyago\nMbikurwaho byose;\nIcyo ngusabye n’ uko\nNzajya ngushimisha."
+        "content": "Nguhaye, Data wera,\nUyu mwaka wose,\nNgo mbone kub’ uwawe\nMu bibaho byose\nSinasaba kw’ ibyago\nMbikurwaho byose;\nIcyo ngusabye n’ uko\nNzajya ngushimisha."
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Mbe, ni nde wah’ umwana\nByos’ ibyo yifuza?\nNyamara se ntamwima\nIbyiza by’ ukuri\nNawe, Man’ iby’ uduha\nBiradukwiriye:\nBirut’ ibyo twibwira\nN’ ibyo twisabira."
+        "content": "Mbe, ni nde wah’ umwana\nByos’ ibyo yifuza?\nNyamara se ntamwima\nIbyiza by’ ukuri\nNawe, Man’ iby’ uduha\nBiradukwiriye;\nBirut’ ibyo twibwira\nN’ ibyo twisabira."
       },
       {
         "type": "verse",
@@ -14414,12 +14415,12 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 4,
-        "content": "Nib’ uzashaka yuko\nMbon’ imibabaro\nN’ ibyago n’ amakuba,\nNgo mfush’ ibyo nkunda;\nNabw’ uzamfashe, Mana,\nNgo nibuke Yesu,\nUburyo yihanganye,\nUbwo yamfiraga."
+        "content": "Nib’ uzashaka yuko\nMbon’ imibabaro\nN’ ibyago n’ amakuba,\nNgo mfush’ ibyo nkunda;\nNabw’ uzamfashe, Mana,\nNgo nibuke Yesu,\nUburyo yihanganye,\nUbwo yampfiraga."
       },
       {
         "type": "verse",
         "number": 5,
-        "content": "Nuko, mu byago byose\nNzajya ngusingiza,\nMenye kw iby’ umpa byose,\nBiva mu rukundo\nNuk’ uyu mwaka wose\nUb’ uwawe, Mana;\nMu byiza no mu byago,\nMbiguhimbarishe."
+        "content": "Nuko, mu byago byose\nNzajya ngusingiza,\nMenye kw’ iby’ umpa byose,\nBiva mu rukundo\nNuk’ uyu mwaka wose\nUb’ uwawe, Mana;\nMu byiza no mu byago,\nMbiguhimbarishe."
       }
     ]
   },
@@ -14435,12 +14436,12 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Yesu yageze mu Rwanda,\nN’ i Burund’ agerayo;\nYigerey’ i Tanganyika\nN’ i Bugande n’ i Kongo\nYadukuye mu bugoryi\nNo mu mwijima mwinshi;\nTumuberey’ umuryango:\nTumusingize cyane!"
+        "content": "Yesu yageze mu Rwanda,\nN’ i Burund’ agerayo;\nYigerey’ i Tanganyika\nN’ i Bugande n’ i Kongo,\nYadukuye mu bugoryi\nNo mu mwijima mwinshi;\nTumuberey’ umuryango:\nTumusingize cyane!"
       },
       {
         "type": "verse",
         "number": 2,
-        "content": "Imana yishimye cyane\nKubon’ ibyo yaremye;\nByari biboneye byose,\nNta n’ inenge byarimo\nMaz’ umunt’ iramurema,\nAb’ umukurambere\nW’ inyamaswa n’ amatungo;\nByos’ abyit’ amazina."
+        "content": "Imana yishimye cyane\nKubon’ ibyo yaremye;\nByari biboneye byose,\nNta n’ inenge byarimo\nMaz’ umunt’ iramurema,\nAb’ umukurambere,\nW’ inyamaswa n’ amatungo;\nByos’ abyit’ amazina."
       },
       {
         "type": "verse",
@@ -14450,17 +14451,17 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 4,
-        "content": "Yemwe mwes’ abari mw isi\nAbakuru n’ abato,\nNimumenye yukw Imana\nYer’ ikang’ ibyaha pe!\nNi cyo cyatumy’ ic’ Adamu,\nWe na Hawa, mw Edeni,\nIkarimbura ya mirwa,\nSodomu na Gomora."
+        "content": "Yemwe mwes’ abari mw’ isi,\nAbakuru n’ abato,\nNimumenye yukw’ Imana\nYer’ ikang’ ibyaha pe!\nNi cyo cyatumy’ ic’ Adamu,\nWe na Hawa, mw’ Edeni,\nIkarimbura ya mirwa,\nSodomu na Gomora."
       },
       {
         "type": "verse",
         "number": 5,
-        "content": "Yemwe mwes’ abari mw isi,\nNamw’ abari mw ijuru,\nNimumeny’ Imana yacu\nYukw ar’ inyambabazi!\nYatanze n’ Umwana wayo,\nAratubabarizwa;\nYagiriwe nabi cyane,\nBamubamba ku Giti."
+        "content": "Yemwe mwes’ abari mw’ isi,\nNamw’ abari mw’ ijuru,\nNimumeny’ Imana yacu\nYukw’ ar’ inyambabazi!\nYatanze n’ Umwana wayo,\nAratubabarizwa;\nYagiriwe nabi cyane,\nBamubamba ku Giti."
       },
       {
         "type": "verse",
         "number": 6,
-        "content": "Yes’ ashobor’ imitima\nY’ abinangiye bose,\nUhereye mu Bulayi,\nUkageza mur’ Afurika\nNta mitima w’ atabasha,\nNubwo yaba nk’ ibuye;\nNubw’ irimw ibyaha byinshi\nYos’ arayishobora."
+        "content": "Yes’ ashobor’ imitima\nY’ abinangiye bose,\nUhereye mu Bulayi,\nUkageza mur’ Afurika\nNta mitima w’ atabasha,\nNubwo yaba nk’ ibuye;\nNubw’ irimw’ ibyaha byinshi\nYos’ arayishobora."
       }
     ]
   },
@@ -14476,7 +14477,7 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 1,
-        "content": "Reka nshim’ Umwami Yesu\nKuko yankunze rwose:\nYarampinduye mb’ umwana,\nNgo tubane mw ijuru."
+        "content": "Reka nshim’ Umwami Yesu\nKuko yankunze rwose:\nYarampinduye mb’ umwana,\nNgo tubane mw’ ijuru."
       },
       {
         "type": "chorus",
@@ -14545,37 +14546,37 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 3,
-        "content": "Iri n’itangiriro\nRy’umunezero wanjye;\nAha ni h’ umutwaro\nWamvuye mu mugongo."
+        "content": "Iri n’itangiriro\nRy’ umunezero wanjye;\nAha ni h’ umutwaro\nWamvuye mu mugongo."
       },
       {
         "type": "verse",
         "number": 4,
-        "content": "Ku Musaraba mwiza,\nNi h’ umunt’ abonera\nAbagabo batatu,\nBakamuhumuriza."
+        "content": "Ku Musaraba mwiza.\nNi h’ umunt’ abonera\nAbagabo batatu,\nBakamuhumuriza."
       },
       {
         "type": "verse",
         "number": 5,
-        "content": "Ku Musaraba mwiza,\nNi h’ Umunt’ abonera\nUrwandiko rw’ijuru\nRutar’ urw’Itorero."
+        "content": "Ku Musaraba mwiza,\nNi h’ umunt’ abonera\nUrwandiko rw’ ijuru\nRutar’ urw’ Itorero."
       },
       {
         "type": "verse",
         "number": 6,
-        "content": "Umugabo Ntabwenge\nYagiye nta rwandiko,\nAgira ngw azinjira\nNkukw abandi binjira."
+        "content": "Umugabo Ntabwenge\nYagiye nta rwandiko,\nAgira ngw’ azinjira\nNkukw’ abandi binjira."
       },
       {
         "type": "verse",
         "number": 7,
-        "content": "Nukw’ageze Kw’irembo,\nBamubaz’ urwandiko\nRwa katanga ka mbere,\nAsang’ atarufite."
+        "content": "Nukw’ ageze kw’ irembo,\nBamubaz’ urwandiko\nRwa katanga ka mbere,\nAsang’ atarufite."
       },
       {
         "type": "verse",
         "number": 8,
-        "content": "Mu rubavu rwa Yesu,\nHavuyemw amaraso\nY’uruzi rw’ubugingo\nYoz’ umutima wanjye."
+        "content": "Mu rubavu rwa Yesu,\nHavuyemw’ amaraso\nY’uruzi rw’ ubugingo,\nYoz’ umutima wanjye."
       },
       {
         "type": "verse",
         "number": 9,
-        "content": "Gir’ umwete, winjire\nMu maraso ya Yesu;\nUzashirahw inenge\nMu mutima wanduye."
+        "content": "Gir’ umwete, winjire\nMu maraso ya Yesu;\nUzashirahw’ inenge\nMu mutima wanduye."
       }
     ]
   },
@@ -14625,12 +14626,12 @@ export const songs: Song[] = [
       {
         "type": "verse",
         "number": 7,
-        "content": "Kand’ iyo ngiye kugwa,\nArankuyakuya;\nMaz’ akanyigiza hafi\nKukw ankunda cyane."
+        "content": "Kand’ iyo ngiye kugwa,\nArankuyakuya;\nMaz’ akanyigiza hafi\nKukw’ ankunda cyane."
       },
       {
         "type": "verse",
         "number": 8,
-        "content": "N’ ubu ndacyabanguka\nKuyob’ inzira ye;\nNakwihana, nkamwisunga,\nAngaruramw ubwo."
+        "content": "N’ ubu ndacyabanguka\nKuyob’ inzira ye;\nNakwihana, nkamwisunga,\nAngaruramw’ ubwo."
       },
       {
         "type": "verse",
